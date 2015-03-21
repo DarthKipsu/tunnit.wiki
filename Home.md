@@ -1,4 +1,6 @@
-### Welcome to the tunnit wiki!
+### Tunnit wiki
+
+Tuntikirjanpito:
 
 Päivämäärä | Tunnit | Aihe
 -----------|--------|-----
