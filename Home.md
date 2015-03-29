@@ -8,3 +8,4 @@ Päivämäärä | Tunnit | Aihe
 20.3.2015 | 0,5h | Travis setup yms.
 27.3.2015 | 3,5h | Modelit, kirjautuminen
 28.3.2015 | 7h | Kalenteri, kalenterieventit ja ulkoasun hiomista
+29.3.2015 | 2h | Ulkoasun hiomista
