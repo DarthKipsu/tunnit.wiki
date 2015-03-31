@@ -9,3 +9,4 @@ Päivämäärä | Tunnit | Aihe
 27.3.2015 | 3,5h | Modelit, kirjautuminen
 28.3.2015 | 7h | Kalenteri, kalenterieventit ja ulkoasun hiomista
 29.3.2015 | 2h | Ulkoasun hiomista
+30.3.2015 | 3h | Yksikkötestit ja feature testausta
