@@ -10,3 +10,4 @@ Päivämäärä | Tunnit | Aihe
 28.3.2015 | 7h | Kalenteri, kalenterieventit ja ulkoasun hiomista
 29.3.2015 | 2h | Ulkoasun hiomista
 30.3.2015 | 3h | Yksikkötestit ja feature testausta
+31.3.2015 | 2,5h | Testien parantelua ja refaktorointia
