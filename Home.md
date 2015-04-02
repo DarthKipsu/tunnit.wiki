@@ -11,3 +11,4 @@ Päivämäärä | Tunnit | Aihe
 29.3.2015 | 2h | Ulkoasun hiomista
 30.3.2015 | 3h | Yksikkötestit ja feature testausta
 31.3.2015 | 2,5h | Testien parantelua ja refaktorointia
+2.4.2015 | 2h | Tiimiin liittymis pyynnön lähettäminen ja näyttäminen
