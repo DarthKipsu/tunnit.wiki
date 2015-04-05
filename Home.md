@@ -13,3 +13,4 @@ Päivämäärä | Tunnit | Aihe
 31.3.2015 | 2,5h | Testien parantelua ja refaktorointia
 2.4.2015 | 2h | Tiimiin liittymis pyynnön lähettäminen ja näyttäminen
 3.4.2015 | 2h | Tiimiin liittymiset ja poistumiset valmiiksi
+5.4.2015 | 4h | Kalenteri ja tiiminäkymien fiksailua
