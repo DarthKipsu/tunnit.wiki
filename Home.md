@@ -1,1 +1,3 @@
 ### Tunnit wiki
+
+**[Tuntikirjanpito](../Tuntikirjanpito)**
