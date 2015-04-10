@@ -1,1 +1,1 @@
-[erd.pdf](https://github.com/DarthKipsu/tunnit/blob/master/erd.pdf)
+**[erd.pdf](https://github.com/DarthKipsu/tunnit/blob/master/erd.pdf)**
