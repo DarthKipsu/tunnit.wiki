@@ -1,0 +1,3 @@
+Active Record models have been tested with [Rspec](https://github.com/rspec/rspec-rails) and features with [Capybara](https://github.com/jnicklas/capybara).
+
+I've tried to include comprehensive testing of the main features and code coverage with [SimpleCov](https://github.com/colszowka/simplecov) is 100% but editing events through the calendar view (drag & drop) has only been made manually due to difficulties in testing it.
