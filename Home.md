@@ -1,4 +1,4 @@
 ### Tunnit wiki
 
-**[Tuntikirjanpito](Tuntikirjanpito)**   
-**[Datamalli](https://github.com/DarthKipsu/tunnit/blob/master/erd.pdf)**
+**[Work schedule](Tuntikirjanpito)**   
+**[Model diagram](https://github.com/DarthKipsu/tunnit/blob/master/erd.pdf)**
