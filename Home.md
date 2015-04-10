@@ -6,4 +6,5 @@ You can use it to keep track of your work hours on your personal projects or cre
 
 **[Model diagram](https://github.com/DarthKipsu/tunnit/blob/master/erd.pdf)**   
 **[Test principles](Test-principles)**   
+**[Users manual](Users-manual)**       
 **[Work schedule](Work-schedule)**   
