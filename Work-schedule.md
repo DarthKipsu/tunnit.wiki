@@ -15,3 +15,4 @@ Date | Hours | About
 6.4.2015 | 1,5h | Allocating hours
 10.4.2015 | 1,5h | Fix bugs, model diagram with Rails ERD and write project description
 13.4.2015 | 0,5h | Small fixes
+16.4.2015 | 1,5h | Setup PDFkit for reports
