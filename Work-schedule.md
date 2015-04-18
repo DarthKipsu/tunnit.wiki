@@ -17,3 +17,4 @@ Date | Hours | About
 13.4.2015 | 0,5h | Small fixes
 16.4.2015 | 1,5h | Setup PDFkit for reports
 17.4.2015 | 1h | Generate first hours report
+18.4.2015 | 2,5h | Generate reports with custom time intervals
