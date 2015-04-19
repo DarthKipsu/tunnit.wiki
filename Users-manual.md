@@ -8,4 +8,6 @@ Once your teams and projects are checked you can add hours from the 'Add an hour
 
 You can also allocate hours for each user in a project, if you know how many hours they have for use in that project. Simply go to the project page and fill the hours to allocate on the allocate hours field and press the button next to it. To remove the allocations, you can click the trash can button next to it.
 
-Next to users on the project page is a graph showing how big part of the project hous is by that member. If you allocate hours then the graph shows how much they have left of their allocation or in red if they have exeeded their limit.
+Next to users on the project page is a graph showing how big part of the project hous is by that member. If you allocate hours then the graph shows how much they have left of their allocation or in red if they have exeeded their limit. You can also print a report of the project hours used during a timeframe you specify from the project page by selecting start and end times and clicking generate report.
+
+Reports can also be generated for a single user from the users page in a similar fashion.
